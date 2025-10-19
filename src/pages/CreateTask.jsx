@@ -30,7 +30,7 @@ const CreateTask = () => {
 
     try {
       // Adjust the URL according to your backend
-      await axios.post('https://task-server-cb3s.onrender.com/api/tasks', form);
+      await axios.post("https://task-server-cb3s.onrender.com/api/tasks", form);
 
       // Redirect to dashboard after success
       navigate('/dashboard');
